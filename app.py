@@ -28,6 +28,8 @@ def load_data():
 
     print(type(df["time"]))
 
+    print('modificado por companero')
+
     return df
     
 
