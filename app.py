@@ -26,6 +26,8 @@ def load_data():
     df['time'] = pd.to_datetime(df['time'])
     df.set_index('time', inplace=True)
 
+    print(type(df["time"]))
+
     return df
     
 
